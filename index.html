@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fred World 3.0</title>
+  <style>
+    body {
+      margin: 0;
+      background: #eaf6ff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: #003366;
+    }
+
+    header {
+      background: #003366;
+      color: white;
+      padding: 35px 15px;
+    }
+
+    h1 { font-size: 42px; }
+    h2 { color: #003366; }
+
+    section {
+      background: white;
+      margin: 25px auto;
+      padding: 25px;
+      border-radius: 18px;
+      width: 85%;
+      max-width: 850px;
+      box-shadow: 0 3px 12px #b5d5eb;
+    }
+
+    img {
+      max-width: 90%;
+      border-radius: 15px;
+    }
+
+    button {
+      background: #003366;
+      color: white;
+      padding: 15px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      font-size: 17px;
+      cursor: pointer;
+    }
+
+    button:hover { background: #168bd2; }
+
+    #country {
+      background: #eaf6ff;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 12px;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #003366;
+      color: white;
+      padding: 25px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌍 WELCOME TO FRED WORLD!</h1>
+    <h2 style="color:white">Sharing Knowledge With The World</h2>
+    <p>Explore, Learn and Have Fun!</p>
+  </header>
+
+  <section>
+    <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=1000" alt="Planet Earth" width="400">
+    <h2>WELCOME TO MY AMAZING WORLD!</h2>
+    <p>This is my first website.</p>
+    <p>I am Fred, a future technology professional.</p>
+  </section>
+
+  <section>
+    <h2>🌎 WORLD EXPLORER</h2>
+    <p>Choose a country to discover something amazing!</p>
+    <button onclick="showCountry('Kenya')">🇰🇪 Kenya</button>
+    <button onclick="showCountry('USA')">🇺🇸 USA</button>
+    <button onclick="showCountry('Japan')">🇯🇵 Japan</button>
+    <div id="country">
+      <h3>Your adventure starts here!</h3>
+      <p>Choose a country above!</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>🚀 MY MISSION</h2>
+    <p>Sharing knowledge with the world!</p>
+    <p>Learning technology and making amazing things.</p>
+  </section>
+
+  <section>
+    <h2>⭐ THANK YOU FOR VISITING!</h2>
+    <p>Welcome to my digital world!</p>
+    <button onclick="welcomeMessage()">CLICK ME!</button>
+  </section>
+
+  <footer>
+    <p>© 2026 Fred World | Created by Fred 🌍</p>
+    <p>Knowledge connects the world!</p>
+  </footer>
+
+  <script>
+    function showCountry(country) {
+      let info = "";
+
+      if (country === "Kenya") {
+        info = `
+          <h2>🇰🇪 KENYA</h2>
+          <p>Capital: Nairobi</p>
+          <p>Kenya is famous for wildlife, athletics and beautiful landscapes!</p>
+        `;
+      } else if (country === "USA") {
+        info = `
+          <h2>🇺🇸 UNITED STATES</h2>
+          <p>Capital: Washington, D.C.</p>
+          <p>Famous for the Statue of Liberty and many exciting cities!</p>
+        `;
+      } else if (country === "Japan") {
+        info = `
+          <h2>🇯🇵 JAPAN</h2>
+          <p>Capital: Tokyo</p>
+          <p>Famous for technology, Mount Fuji and beautiful traditions!</p>
+        `;
+      }
+
+      document.getElementById("country").innerHTML = info;
+    }
+
+    function welcomeMessage() {
+      alert("Hello Fred! Welcome to Fred World! 🌍");
+    }
+  </script>
+</body>
+</html>
